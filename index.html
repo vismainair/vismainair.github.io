@@ -1,0 +1,92 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css" />
+    <style>
+      * {
+        font-family: "Source Serif 4", serif;
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 100%;
+        margin: 0;
+      }
+
+      header {
+        min-height: 67vh;
+        background-image: url("hero.svg");
+        width: 100%;
+        color: oklch(1 0 1);
+        padding: 2rem;
+
+        /* Bottom-left positioning */
+        display: flex;
+        align-items: flex-end; 
+        justify-content: flex-start;
+      }
+
+      .hero-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 12vw, 8rem);
+        font-weight: 500;
+        margin: 0;
+        line-height: 0.9;
+      }
+
+
+      h2 {
+        font-size: clamp(1rem, 2.5vw, 1.8rem);
+        font-weight: 400;
+        margin: 0;
+        line-height: 1;
+      }
+
+      .hero-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+main {
+  margin: 4rem;
+}
+
+/* Side-by-side on desktop */
+@media screen and (min-width: 600px) {
+  .hero-container {
+    flex-direction: row;
+    align-items: flex-end;        /* fallback */
+    align-items: last baseline;   /* "Writer" sits on the same baseline as "Nair" */
+    gap: 3rem;
+  }
+}
+  
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div class="hero-container">
+        <h1>Vismai Nair</h1>
+        <div class="hero-list">
+          <h2>Human | Student | Programmer | Writer</h2>
+        </div>
+      </div>
+    </header>
+    <main>
+      <h1>The Good Stuff</h1>
+    </main>
+  </body>
+</html>
