@@ -1,0 +1,4 @@
+header {
+    min-height: 50vh;
+    background-color: oklch(0, 0, 1);
+}
