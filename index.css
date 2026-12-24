@@ -1,4 +1,122 @@
 header {
-    min-height: 50vh;
-    background-color: oklch(0, 0, 1);
+  min-height: 50vh;
+  background-color: oklch(0, 0, 1);
+}
+
+/* Base Reset & Typography */
+* {
+  font-family: "Source Serif 4", serif;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* Layout Containers */
+header {
+  min-height: 60vh;
+  background-image: url("hero.svg");
+  width: 100%;
+  color: oklch(1 0 1);
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+main {
+  max-width: 66vw;
+  padding: 0 2rem;
+  justify-self: center;
+  display: flex;
+  flex-flow: column;
+}
+
+@media screen and (max-width: 768px) {
+  main {
+    max-width: 85vw;
+  }
+}
+
+section {
+  margin-bottom: 6rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Lora", serif;
+  margin: 0;
+}
+
+/* Hero Styles */
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: clamp(4rem, 10vw, 10rem);
+  font-weight: 400;
+  margin: 0;
+  line-height: 0.9;
+}
+
+.hero-list h2 {
+  font-size: clamp(1rem, 2.5vw, 1.8rem);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1;
+}
+
+p {
+  font-size: 1.3rem;
+  font-weight: 300;
+}
+
+/* Typography-Heavy Content Styles */
+.section-title {
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 400;
+  margin-bottom: 2rem;
+  color: #333;
+  border-bottom: 2px solid #9e9e9e;
+}
+
+.links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links-list li {
+  margin-bottom: 1rem;
+}
+
+.links-list a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.25rem;
+  transition: opacity 0.2s ease;
+}
+
+.links-list a:hover {
+  opacity: 0.6;
+}
+
+/* Responsive Adjustments */
+@media screen and (min-width: 600px) {
+  .hero-container {
+    flex-direction: row;
+    align-items: last baseline;
+    gap: 3rem;
+  }
 }
